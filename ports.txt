@@ -16,6 +16,7 @@ Port    Container
 8089    apache
 8090    apache
 8091    apache
+8092    apache
 8050    miniflux
 8888    searxng
 9000    portainer
