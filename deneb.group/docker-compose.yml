@@ -1,7 +1,7 @@
 ---
 services:
   apache:
-    container_name: deneb.group
+    container_name: denebgroup
     image: httpd:latest
     restart: unless-stopped
     ports:
