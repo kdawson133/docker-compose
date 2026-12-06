@@ -8,4 +8,4 @@ services:
     - REPLICAS=https://dns2.deneb.group|${PASSWD_REP}
     - FULL_SYNC=true
     - RUN_GRAVITY=true
-    - CRON=* * * * *
+    - CRON=0 * * * *
