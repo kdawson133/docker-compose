@@ -3,6 +3,7 @@ bookstack/db/
 bookstack/app/
 dashmachine/config/
 filebrowser/config/
+filebrowserNEXT/database/
 npm/data/
 npm/letsencrypt/
 portainer/portainer-data/
@@ -13,3 +14,4 @@ miniflux-db
 cygnus-search/searxng
 htdocs/
 immich/library/
+immich/postgres
