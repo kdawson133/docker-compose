@@ -1,0 +1,12 @@
+---
+services:
+  filebrowser:
+    image: ghcr.io/filebrowsernext/filebrowsernext:latest
+    container_name: filebrowser-NEXT
+    user: 1000:1000
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - /titan/vault:/srv
+      - ./database:/database
